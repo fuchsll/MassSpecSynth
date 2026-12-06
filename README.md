@@ -154,7 +154,7 @@ spectrum itself is always a smooth sum of five Gaussians, so it does not show th
 noise, but its peak heights deviate from the true ones. See
 `output/homework5_noise0.5.png` and `output/homework5_noise0.0.png`. The green curve is the noise-free spectrum.
 
-## Answers to the additional questions (Homework 6
+## Answers to the additional questions of Homework 6
 
 **Peaks larger than the median signal:** 
 the peak table is filtered with

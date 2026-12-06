@@ -69,7 +69,7 @@ for noise in noise_levels
               title = "Individual compounds and total (noise = $noise)")
     plot!(p2, mz, vec(total), lw = 3, color = :black, label = "total")
 
-        mz_fine = collect(1.0:0.1:M)
+    mz_fine = collect(1.0:0.1:M)
     p3 = plot(mz, vec(total), lw = 1.5, color = :black, label = "total (measured)",
               xlabel = "m/z bin", ylabel = "intensity",
               title = "Total vs. reconstructed (noise = $noise)")
